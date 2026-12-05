@@ -1,0 +1,82 @@
+:root {
+  /* Font */
+  --ff: "EB Garamond", sans-serif;
+  --ff-logo: "Italianno", sans-serif;
+
+  --f-logo: normal 4.0rem / 1.5em var(--ff-logo);
+  --f-h1:     bold 2.0rem / 3.5em var(--ff);
+  --f-h2:   normal 2.0rem / 2.1em var(--ff);
+  --f-p1:    normal 1.7rem / 1.1em var(--ff);
+  --f-p2:   normal 1.7rem / 1.1em var(--ff);
+  --f-button:  500 75%    / 1.5em sans-serif;
+
+  /* Color */
+  --gray100:      hsl(  0deg,  0%, 100%);
+  --gray70:       hsl(  0deg,  0%,  70%);
+  --c-background: hsl(200deg, 16%,  20%);
+  --c-highlight:  hsl(200deg, 16%,  35%);
+  --c-border:     color-mix(in srgb, white 25%, var(--c-background));
+
+  --border-outline: 1px solid var(--c-border);
+}
+
+.f-logo {
+  font: var(--f-logo);
+  color: var(--gray100);
+}
+
+.f-h1 {
+  font: var(--f-h1);
+  color: var(--gray100);
+}
+
+.f-h2 {
+  font: var(--f-h2);
+  color: var(--gray100);
+}
+
+.f-p1 {
+  font: var(--f-p1);
+  color: var(--gray100);
+}
+
+.f-p2 {
+  font: var(--f-p2);
+  color: var(--gray70);
+}
+
+.f-button {
+  font: var(--f-button);
+  color: var(--gray100);
+  text-align: center;
+}
+
+.icon {
+  background-color: var(--gray100);
+}
+
+#app,
+#sidebar,
+#body-content {
+  background-color: var(--c-background);
+}
+
+#sidebar {
+  border-right: var(--border-outline);
+}
+
+#body-content {
+  border-top: var(--border-outline);
+}
+
+@media screen and (orientation: portrait) {
+  #sidebar {
+    border-top: var(--border-outline);
+    border-right: revert;
+  }
+}
+
+::selection,
+.button:hover {
+  background-color: var(--c-highlight);
+}

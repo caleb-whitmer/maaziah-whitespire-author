@@ -2,25 +2,11 @@
 @keyframes disappear { from { opacity: 1 } to { opacity: 0 } }
 
 :root {
-  /* Fonts */
-  --ff: "EB Garamond", sans-serif;
-  --ff-logo: "Italianno", sans-serif;
-
-  --f-logo: normal 4rem/1.5em var(--ff-logo);
-  --f-h1: normal 2rem/1.25em var(--ff);
-  --f-button: 500 75%/1.5em sans-serif;
-
   /* Animations */
   --aa: 0.25s ease-in-out forwards;
 
   --a-logo-appear: appear var(--aa);
   --a-logo-disappear: disappear var(--aa);
-
-  /* Colors */
-  --c-font:                 hsla(  0deg,  0%,  96%, 100%);
-  --c-background:           hsla(200deg, 16%,  20%, 100%);
-  --c-highlight:            hsla(200deg, 16%,  35%, 100%);
-  --c-border:               color-mix(in srgb, white 5%, var(--c-background));
 
   /* Sidebar */
   --sidebar-width: 3.5rem;
@@ -42,13 +28,8 @@
 
   /* Misc */
   --document-min-width: 540px;
-
   --scroll-to-relative: 25vh;
-
-  --border-outline: 1px solid var(--c-border);
-
   --button-corner-radius: 8px;
-  --button-hover-color: var(--c-highlight);
 }
 
 * {
@@ -63,16 +44,8 @@ svg {
 }
 
 body {
-  color: var(--c-font);
-  font: var(--f-h1);
-
-
   padding: 0;
   margin: 0;
-}
-
-::selection {
-  background: var(--c-highlight);
 }
 
 div#app {
@@ -91,8 +64,6 @@ div#app {
   flex-wrap: nowrap;
 
   scroll-snap-type: x mandatory;
-
-  background: var(--c-background);
 }
 
 div.button {
@@ -106,20 +77,9 @@ div.button {
     aspect-ratio: 1/1;
     margin-top: 4px;
 
-    background-color: var(--c-font);
-
     mask-size: contain;
     mask-position: center;
   }
-
-  div.text {
-    font: var(--f-button);
-    text-align: center;
-  }
-}
-
-div.button:hover {
-  background: var(--button-hover-color);
 }
 
 div#sidebar {
@@ -130,9 +90,6 @@ div#sidebar {
 
   min-width: var(--sidebar-width);
   max-width: var(--sidebar-width);
-
-  background: var(--c-background);
-  border-right: var(--border-outline);
 
   overflow-y: auto;
 
@@ -272,22 +229,16 @@ div.landing.sun::after {
 
 div#logo {
   user-select: none;
-  font: var(--f-logo);
 
   margin: 1rem 1rem;
   animation: var(--a-logo-appear);
 
-  p {
-    margin: unset;
-    word-wrap: break-word;
-  }
+  word-wrap: break-word;
 }
 
 div#body-content {
   display: flow-root;
   min-height: 2000px;
-  background: var(--c-background);
-  border-top: var(--border-outline);
 
   padding: 0 1rem;
   text-align: justify;
@@ -299,14 +250,11 @@ div#body-content {
   div#app {
     flex-direction: column-reverse;
   }
-l
+
   /* Sidebar becomes row order flex */
   div#sidebar {
     overflow-y: clip;
     overflow-x: auto;
-
-    border-top: var(--border-outline);
-    border-right: revert;
 
     flex-direction: row;
     justify-content: space-around;

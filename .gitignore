@@ -5,7 +5,9 @@
 dist/*
 # Allow index and style
 !dist/index.html
-!dist/style.css
+!dist/layout.css
+!dist/feel.css
+
 target/
 lib_managed/
 src_managed/

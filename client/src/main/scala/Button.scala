@@ -15,7 +15,7 @@ def Button( id: String,
     div(cls := "icon"),
     div(
       text,
-      cls := "text"
+      cls := Seq("f-button")
     ),
     onClick --> callback(),
     cls := "button",

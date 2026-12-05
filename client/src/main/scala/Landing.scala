@@ -189,9 +189,9 @@ def Landing = {
             ),
     LandingWrapper(
       div(
-        p("Maaziah Whitespire"),
-        // p("MAAZIAH WHITESPIRE"),
-        idAttr := "logo"
+        "Maaziah Whitespire",
+        idAttr := "logo",
+        cls := Seq("f-logo")
       ),
       layer = sunLayer
     )
