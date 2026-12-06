@@ -6,14 +6,18 @@
   --f-logo: normal 4.0rem / 1.5em var(--ff-logo);
   --f-h1:     bold 2.0rem / 3.5em var(--ff);
   --f-h2:   normal 2.0rem / 2.1em var(--ff);
-  --f-p1:    normal 1.7rem / 1.1em var(--ff);
-  --f-p2:   normal 1.7rem / 1.1em var(--ff);
-  --f-button:  500 75%    / 1.5em sans-serif;
+  --f-p1:   normal 1.7rem / 1.1em var(--ff);
+  --f-p2:   normal 1.7rem / 2.0em var(--ff);
+  --f-button:  500 1.0rem / 1.0em sans-serif;
+  --f-bar-button:500  75% / 1.5em sans-serif;
 
   /* Color */
   --gray100:      hsl(  0deg,  0%, 100%);
   --gray70:       hsl(  0deg,  0%,  70%);
+  --gray25:       hsl(  0deg,  0%,  25%);
+  --gray10:       hsl(  0deg,  0%,  10%);
   --c-background: hsl(200deg, 16%,  20%);
+  --c-card:       color-mix(in srgb, white 10%, var(--c-background));
   --c-highlight:  hsl(200deg, 16%,  35%);
   --c-border:     color-mix(in srgb, white 25%, var(--c-background));
 
@@ -28,6 +32,30 @@
 .f-h1 {
   font: var(--f-h1);
   color: var(--gray100);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  div {
+    font: var(--f-h1);
+  }
+}
+.f-h1::before {
+  content: "";
+  padding-left: 100px;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(to left, white, transparent);
+  border-image-slice: 1;
+  flex: 0 0 0;
+}
+.f-h1::after {
+  content: "";
+  padding-left: 100px;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(to right, white, transparent);
+  border-image-slice: 1;
+  flex: 0 0 0;
 }
 
 .f-h2 {
@@ -47,6 +75,12 @@
 
 .f-button {
   font: var(--f-button);
+  color: var(--gray100);
+  text-align: center;
+}
+
+#sidebar .f-button {
+  font: var(--f-bar-button);
   color: var(--gray100);
   text-align: center;
 }
@@ -76,7 +110,28 @@
   }
 }
 
+.button {
+  border: var(--border-outline);
+  background-color: var(--gray25);
+}
+
+#sidebar .button {
+  border: none;
+  background-color: transparent;
+}
+
 ::selection,
 .button:hover {
+  border-color: transparent;
   background-color: var(--c-highlight);
+}
+
+#body::after {
+  content: "\00A9\0020Maaziah Whitespire 2026 | Site designed by Caleb Whitmer";
+  display: block;
+  text-align: center;
+  color: var(--gray70);
+  font: var(--f-p2);
+  background-color: var(--c-background);
+  border-top: var(--border-outline);
 }

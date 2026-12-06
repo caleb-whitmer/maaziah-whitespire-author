@@ -76,6 +76,8 @@ def Main(args: String*): Unit = {
       Landing,
       div(
         ContentAbout,
+        ContentWorks,
+        ContentContact,
         idAttr := "body-content"
       ),
       onScroll.passive(_.throttle(50)) --> logoAppearOnScroll()
