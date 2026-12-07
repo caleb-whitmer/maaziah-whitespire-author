@@ -135,3 +135,20 @@
   background-color: var(--c-background);
   border-top: var(--border-outline);
 }
+
+/*body::before {
+  user-select: none;
+  pointer-events: none;
+  content: "PROTOTYPE A";
+  z-index: 100;
+  display: block;
+  text-align: center;
+  color: hsla(0deg, 100%, 50%, 10%);
+  font: bold 4rem/1em sans-serif;
+  position: fixed;
+  
+  left: 0;
+  bottom: 0;
+  transform: rotate(-45deg);
+  transform-origin: 0 0;
+}*/

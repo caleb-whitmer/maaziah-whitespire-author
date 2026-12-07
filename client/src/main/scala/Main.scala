@@ -85,4 +85,23 @@ def Main(args: String*): Unit = {
   )
 
   render(appContainer, app)
+
+  // Prototype water mark
+  val body = dom.document.body
+  val watermark = Seq(
+    div(
+      "PROTOTYPE A",
+      position := "fixed",
+      color := "white",
+      opacity := "0.05",
+      font := "bold 1rem/1em sans-serif",
+      pointerEvents := "none",
+      zIndex := 100,
+      top := "50%",
+      left := "50%",
+      transformOrigin := "center",
+      transform := "translate(-50%, -50%) rotate(-45deg) scale(2)",
+    )
+  )
+  render(body, watermark)
 }
